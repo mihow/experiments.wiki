@@ -20,3 +20,7 @@ Angles to tackle:
 
 
 Training a NN on the 4 gray pixels from deep space that actually represent a solar system.
+
+Cam Trap R package:  Camera Trap Data Management and Preparation of Occupancy and Spatial Capture-Recapture Analyses
+http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12600/full
+https://cran.r-project.org/web/packages/camtrapR/
