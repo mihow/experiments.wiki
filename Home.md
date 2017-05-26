@@ -34,3 +34,11 @@ http://docs.opendap.org/index.php/Dataset_List
 Forest Cover Dataset!
 https://archive.ics.uci.edu/ml/datasets/covertype
 http://cs229.stanford.edu/proj2014/Kevin%20Crain,%20Graham%20Davis,%20Classifying%20Forest%20Cover%20Type%20using%20Cartographic%20Features.pdf
+
+Successful remote sensing of crop yields from remote sensing (2017)
+http://sustain.stanford.edu/crop-yield-analysis
+https://cs.stanford.edu/~ermon/group/website/papers/jiaxuan_AAAI17.pdf
+
+
+Prabu Ravindran is developing a deep learning system for automated wood identification in the Center for Wood Anatomy Research, Forest Products Laboratory, and the U of Wisconsin Botany Department. This system will be deployed to combat illegal logging and identify wood products. 
+
